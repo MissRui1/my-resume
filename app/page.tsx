@@ -31,6 +31,7 @@ export default function Home() {
           <h2 style={styles.title}>About</h2>
           <p style={styles.bio}>
             我是一个充满活力和创造力的女生，喜欢探索新事物，也享受在不同体验中发现世界的连接方式。
+            
             喜欢用 AI 和开源工具把灵感快速做成产品，在不断动手与迭代中探索“从 idea 到 MVP”的创造过程。
             <br /><br />
             让灵感真正发生 💡🔥
